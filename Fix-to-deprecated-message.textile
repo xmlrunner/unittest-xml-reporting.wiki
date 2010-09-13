@@ -1,0 +1,6 @@
+Line 220 has a deprecated method, 
+\unittest_xml_reporting-1.0.3-py2.6.egg\xmlrunner\__init__.py:220: DeprecationWarning: BaseException.message has been deprecated as of Python 2.6
+
+to fix this you simply need to make one little change to that line.
+Original: failure.setAttribute('message', test_result.err[1].message)
+New: failure.setAttribute('message', str(test_result.err[1]))
