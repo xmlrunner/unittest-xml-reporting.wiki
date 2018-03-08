@@ -1,1 +1,3 @@
 Welcome to the unittest-xml-reporting wiki!
+
+"ReadTheDocs":http://unittest-xml-reporting.readthedocs.io/en/latest/
